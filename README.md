@@ -33,7 +33,7 @@
 </div>
 
 ###
-<img data-importer="snake" src="https://raw.githubusercontent.com/kalhara2megha/kalhara2megha/snake-output/snake.svg" alt="Snake animation" />
+![snake gif](https://github.com/kalhara2megha/kalhara2megha/blob/output/github-snake-dark.svg)
 ###
 
 <div data-importer="socials" align="center">
