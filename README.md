@@ -1,10 +1,8 @@
-<img data-importer="image" align="left" height="100" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGI1b2dsN2ppcDI5MTZ2emZia3J2OHFieDJlZHRrdjZwZm0zMm1jayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/VbnUQpnihPSIgIXuZv/giphy.gif"  />
-
-###
+<img align="left" width="55" alt="Kalhara" src="https://github.com/user-attachments/assets/4c150c88-ef40-4383-b233-6a90b115de03" />
 
 <h1 data-importer="text" align="left">Hey, I'm Kalhara 👋</h1>
 
-###
+<br clear="both">
 
 <br clear="both">
 
